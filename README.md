@@ -1,5 +1,5 @@
 # Testing
- 
+   
 Java, Selenium, TestNG
 Maven, AssertJ, POM
 Thread Local Support → Thread Safety
