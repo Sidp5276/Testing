@@ -10,3 +10,4 @@ TestNG, @Test, Before and After Method
 Cloud Grids - Selenoid Docker integration
 SonarLint, Java > 8
 Run Local and on Selenoid Integration
+
